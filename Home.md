@@ -1,0 +1,1 @@
+[Garoto com notebook ](https://br.freepik.com/vetores-gratis/ilustracao-do-conceito-de-freelancer_209078856.html)
